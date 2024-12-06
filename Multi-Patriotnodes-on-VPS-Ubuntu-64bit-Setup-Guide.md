@@ -6,8 +6,8 @@ You will need your server details for progressing through this guide.
 
 First the basic requirements:
 
-    1. 5000 FREED for each Patriotnodes.
-    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 5000 FREED and can be turned on and off without affecting the Patriotnodes.
+    1. 10000 FREED for each Patriotnodes.
+    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 10000 FREED and can be turned on and off without affecting the Patriotnodes.
     3. Server (VPS – The computer that will be on 24/7).
     4. A unique IP address for your VPS / Remote wallets.
     5. VPS server needs 1500 MB RAM memory for each Patriotnode.
@@ -26,10 +26,10 @@ The basic reasoning for these requirements is that you get to keep your FREED in
 
 You can use same address for many Patriotnodes, but better create new address for each Patriotnode.
 
-3) Still in the control wallet, send 5000 FREED to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 5000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 FREED; No less, no more.)
+3) Still in the control wallet, send 10000 FREED to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 10000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 10000 FREED; No less, no more.)
 
 4) Still in the control wallet, enter the command into the console:
-`getpatriotnodeoutputs` (This gets the proof of transaction of sending 5000 FREED)
+`getpatriotnodeoutputs` (This gets the proof of transaction of sending 10000 FREED)
 
 5) Still on the main computer, open Patriotnode configuration file by Tools > Open Patriotnode Configuration File and add the following line to it:
 
