@@ -6,8 +6,8 @@ You will need your server details for progressing through this guide.
 
 First the basic requirements:
 
-    1. 5000 TRUMP for each Patriotnodes.
-    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 5000 TRUMP and can be turned on and off without affecting the Patriotnodes.
+    1. 5000 FREED for each Patriotnodes.
+    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 5000 FREED and can be turned on and off without affecting the Patriotnodes.
     3. Server (VPS – The computer that will be on 24/7).
     4. A unique IP address for your VPS / Remote wallets.
     5. VPS server needs 1500 MB RAM memory for each Patriotnode.
@@ -26,10 +26,10 @@ The basic reasoning for these requirements is that you get to keep your TRUMP in
 
 You can use same address for many Patriotnodes, but better create new address for each Patriotnode.
 
-3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 5000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
+3) Still in the control wallet, send 5000 FREED to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 5000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 FREED; No less, no more.)
 
 4) Still in the control wallet, enter the command into the console:
-`getpatriotnodeoutputs` (This gets the proof of transaction of sending 5000 TRUMP)
+`getpatriotnodeoutputs` (This gets the proof of transaction of sending 5000 FREED)
 
 5) Still on the main computer, open Patriotnode configuration file by Tools > Open Patriotnode Configuration File and add the following line to it:
 
@@ -50,14 +50,14 @@ Substitute it with your own values and without the “<>”s
 
     `cd ~ && sudo apt-get update && sudo apt-get install unzip nano build-essential -y`
 
-    `wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.Linux.zip && unzip TrumpCoin.Linux.zip && mkdir trump1 && cp ./TrumpCoin/trumpcoind ./trump1 && cp ./TrumpCoin/trumpcoin-cli ./trump1 && wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.bootstrap.zip && unzip TrumpCoin.bootstrap.zip -d ~/trump1`
+    `wget https://github.com/FreedomCoin-Project/FreedomCoin-Core/releases/download/5.4.0.0/FreedomCoin-Core-Linux.zip && unzip FreedomCoin-Core-Linux.zip && mkdir freed1 && cp ./FreedomCoin/freedomcoind ./freed1 && cp ./freedomCoin/freedomcoin-cli ./freed1 && wget https://freedomcoin.global/wallets/bootstrap.zip && unzip bootstrap.zip -d ~/freed1`
 
  
 Configuration Cont.
 
 7) Now on the VPS, create configuration file:
 
-    `nano ~/trump1/trumpcoin.conf`
+    `nano ~/freed1/freedomcoin.conf`
 
   Make the config look like this:
 
@@ -87,35 +87,35 @@ Ctrl+o, enter and Ctrl+x
 
  Now, you need to start first patriotnode, let it sync to copy all files to 2nd Patriotnode directory to avoid fresh syncing of 2nd and another Patriotnode.
  
-`cd ~/trump1 && ./trumpcoind -datadir=./`
+`cd ~/freed1 && ./freedomcoind -datadir=./`
 
 To check wallet info use:
 
-`./trumpcoin-cli -datadir=./ getinfo`
+`./freedomcoin-cli -datadir=./ getinfo`
 
 When wallet is fully synced:
 
-`./trumpcoin-cli -datadir=./ stop`
+`./freedomcoin-cli -datadir=./ stop`
 
 `rm debug.log wallet.dat`
 
-9) Make copy of 1st Patriotnode directory. Copy that directory many times you need, just change number of directory (for example trump2, trump3, etc.)
+9) Make copy of 1st Patriotnode directory. Copy that directory many times you need, just change number of directory (for example freed2, freed3, etc.)
 
-`cd && cp -r trump1 trump2`
+`cd && cp -r freed1 freed2`
 
 10) Start 1st Patriotnode wallet again
 
-`cd ~/trump1 && ./trumpcoind -datadir=./`
+`cd ~/freed1 && ./freedomcoind -datadir=./`
 
 11) Start 2nd and another Patriotnode wallet
 
 First you have to edit 2nd and another config files with different rpcport and patriotnodeprivkey:
 
-`cd ~/trump2 && nano trumpcoin.conf`
+`cd ~/freed2 && nano freedomcoin.conf`
 
 Then start it:
 
-`./trumpcoind -datadir=./`
+`./freedomcoind -datadir=./`
 
 12) Start Patriotnodes in local wallet.
  
@@ -127,9 +127,9 @@ The following should appear:
 “Successfully started patriotnode”,
 
 
-– Back in the VPS (remote wallet) and check Patriotnode status (change trump1 to trump2 and another wallet directory for status of each Patriotnode)
+– Back in the VPS (remote wallet) and check Patriotnode status (change freed1 to freed2 and another wallet directory for status of each Patriotnode)
 
-`cd ~/trump1 && ./trumpcoin-cli -datadir=./ getpatriotnodestatus`
+`cd ~/freed1 && ./freedomcoin-cli -datadir=./ getpatriotnodestatus`
 
 You should see something like:
 
