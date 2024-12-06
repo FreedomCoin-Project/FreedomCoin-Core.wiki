@@ -12,7 +12,7 @@ First the basic requirements:
     4. A unique IP address for your VPS / Remote wallets.
     5. VPS server needs 1500 MB RAM memory for each Patriotnode.
 
-The basic reasoning for these requirements is that you get to keep your TRUMP in your local wallet and host your Patriotnodes remotely, securely.
+The basic reasoning for these requirements is that you get to keep your FREED in your local wallet and host your Patriotnodes remotely, securely.
 
 
 **Configuration**
