@@ -50,7 +50,7 @@ Substitute it with your own values and without the “<>”s
 
     `cd ~ && sudo apt-get update && sudo apt-get install unzip nano build-essential -y`
 
-    `wget https://github.com/FreedomCoin-Project/FreedomCoin-Core/releases/download/5.4.0.0/FreedomCoin-Core-Linux.zip && unzip FreedomCoin-Core-Linux.zip && mkdir freed1 && cp ./FreedomCoin/freedomcoind ./freed1 && cp ./freedomCoin/freedomcoin-cli ./freed1 && wget https://freedomcoin.global/wallets/bootstrap.zip && unzip bootstrap.zip -d ~/freed1`
+    `wget https://github.com/FreedomCoin-Project/FreedomCoin-Core/releases/download/5.4.0.0/FreedomCoin-Core-Linux.zip && unzip FreedomCoin-Core-Linux.zip && mkdir freed1 && cp ./FreedomCoin-Core-Linux/freedomcoind ./freed1 && cp ./FreedomCoin-Core-Linux/freedomcoin-cli ./freed1 && wget https://freedomcoin.global/wallets/bootstrap.zip && unzip bootstrap.zip -d ~/freed1`
 
  
 Configuration Cont.
